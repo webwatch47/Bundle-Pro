@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Membership Pro – 50,000+ Videos & Web Series</title>
+<meta name="description" content="50,000+ videos and web series in one private Telegram channel. One-time payment, lifetime access.">
+<meta name="theme-color" content="#0a0806">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👑</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,800;1,9..144,600&family=Space+Grotesk:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0a0806; --panel:#15110b; --line:#3a2f1a;
+  --gold:#d4a73a; --gold-hi:#f1cf6b; --gold-lo:#7a5c14;
+  --text:#f4ead2; --muted:#a89c82;
+  --serif:'Fraunces',Georgia,serif; --sans:'Space Grotesk',system-ui,sans-serif; --mono:'Space Mono',ui-monospace,monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:var(--sans);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+.wrap{max-width:720px;margin:0 auto;padding:0 20px}
+:focus-visible{outline:2px solid var(--gold-hi);outline-offset:3px}
+
+/* ticker */
+.ticker{background:var(--gold);color:#120d03;font:700 12px var(--mono);letter-spacing:.08em;text-transform:uppercase;overflow:hidden;white-space:nowrap;padding:8px 0}
+.ticker div{display:inline-block;padding-left:100%;animation:tick 28s linear infinite}
+@keyframes tick{to{transform:translateX(-100%)}}
+
+/* header */
+header{display:flex;justify-content:space-between;align-items:center;padding:22px 0 8px;gap:12px}
+.logo{display:flex;align-items:center;gap:10px;font:800 20px var(--serif)}
+.logo i{width:12px;height:12px;border-radius:50%;background:var(--gold);box-shadow:0 0 12px var(--gold)}
+.pill{display:flex;align-items:center;gap:8px;border:1px solid var(--gold-lo);border-radius:99px;padding:5px 12px;font:12px var(--mono);color:var(--gold-hi)}
+.pill:before{content:"";width:7px;height:7px;border-radius:50%;background:#4cd37b}
+
+/* hero */
+.hero{padding:34px 0 44px}
+.tape{display:inline-block;background:var(--gold);color:#120d03;font:700 12px var(--mono);padding:5px 12px;transform:rotate(-2deg);margin-bottom:22px;letter-spacing:.06em}
+h1{font:800 clamp(2.6rem,11vw,4.6rem)/1.02 var(--serif);letter-spacing:-.02em}
+h1 em{display:block;color:var(--gold);font-style:italic;font-weight:600}
+.lead{color:var(--muted);max-width:46ch;margin:20px 0 26px;font-size:1.05rem}
+.price{display:flex;align-items:center;gap:16px;margin-bottom:26px}
+.price b{font:800 3.4rem/1 var(--serif);color:var(--gold-hi)}
+.price small{display:block;border-left:2px solid var(--gold);padding-left:14px;font:12px/1.7 var(--mono);color:var(--muted);text-transform:uppercase}
+.stars{font:12px var(--mono);color:var(--gold);margin:-14px 0 24px}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:linear-gradient(180deg,var(--gold-hi),var(--gold));color:#120d03;font:700 15px var(--sans);letter-spacing:.06em;text-transform:uppercase;text-decoration:none;padding:17px 30px;border:0;box-shadow:6px 6px 0 var(--gold-lo);transition:transform .15s,box-shadow .15s;cursor:pointer}
+.btn:hover{transform:translate(3px,3px);box-shadow:3px 3px 0 var(--gold-lo)}
+.btn:active{transform:translate(6px,6px);box-shadow:0 0 0 var(--gold-lo)}
+.ticks{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:26px;font:13px var(--mono);color:var(--muted)}
+.ticks span:before{content:"✓ ";color:var(--gold)}
+
+/* reel ticket */
+.reel{margin:10px 0 56px;background:var(--panel);border:1px solid var(--gold-lo);outline:1px solid var(--line);outline-offset:5px;padding:22px;font-family:var(--mono)}
+.reel .top{display:flex;justify-content:space-between;color:var(--muted);font-size:12px;border-bottom:1px dashed var(--gold-lo);padding-bottom:12px;margin-bottom:18px}
+.reel .grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.reel b{display:block;font:800 2.2rem/1 var(--serif);color:var(--gold-hi)}
+.reel span{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.1em}
+.reel .bot{border-top:1px dashed var(--gold-lo);margin-top:18px}
+.edge{height:14px;background:var(--gold);clip-path:polygon(0 100%,2% 0,4% 100%,6% 0,8% 100%,10% 0,12% 100%,14% 0,16% 100%,18% 0,20% 100%,22% 0,24% 100%,26% 0,28% 100%,30% 0,32% 100%,34% 0,36% 100%,38% 0,40% 100%,42% 0,44% 100%,46% 0,48% 100%,50% 0,52% 100%,54% 0,56% 100%,58% 0,60% 100%,62% 0,64% 100%,66% 0,68% 100%,70% 0,72% 100%,74% 0,76% 100%,78% 0,80% 100%,82% 0,84% 100%,86% 0,88% 100%,90% 0,92% 100%,94% 0,96% 100%,98% 0,100% 100%)}
+
+/* sections */
+section{padding:56px 0}
+h2{font:800 clamp(1.9rem,7vw,2.6rem)/1.1 var(--serif);margin-bottom:30px;display:flex;align-items:center;gap:16px}
+h2:after{content:"";flex:1;border-top:2px dashed var(--line)}
+
+.cards{display:grid;gap:0}
+.card{position:relative;padding:22px 44px 22px 0;border-top:1px solid var(--line)}
+.card:first-child{border-top:2px solid var(--gold-lo)}
+.card .k{position:absolute;right:0;top:22px;background:var(--gold);color:#120d03;font:700 11px var(--mono);width:22px;height:22px;display:grid;place-items:center}
+.card h3{font:700 1.15rem var(--sans);margin:6px 0 4px}
+.card p{color:var(--muted);font-size:.95rem}
+.card .ic{font-size:1.6rem}
+@media(min-width:640px){.cards{grid-template-columns:1fr 1fr;column-gap:36px}}
+
+/* steps */
+.steps{position:relative;margin-left:6px;padding-left:34px;border-left:2px solid var(--gold-lo)}
+.step{position:relative;margin-bottom:30px}
+.step:last-child{margin-bottom:0}
+.step i{position:absolute;left:-52px;top:0;width:34px;height:34px;background:var(--gold);color:#120d03;font:700 16px var(--mono);display:grid;place-items:center;font-style:normal;box-shadow:3px 3px 0 var(--gold-lo)}
+.step h3{font:700 1.2rem var(--sans);margin-bottom:4px}
+.step p{color:var(--muted)}
+.steps-cta{margin-top:36px}
+
+/* accordion */
+details{border-top:1px solid var(--line)}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;padding:18px 4px;font:700 1.05rem var(--sans)}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";color:var(--gold);font:700 22px var(--mono);transition:transform .2s}
+details[open] summary:after{transform:rotate(45deg)}
+details p{padding:0 4px 20px;color:var(--muted)}
+
+/* final */
+.final{text-align:center;padding:70px 0 60px}
+.final .tape{transform:rotate(2deg)}
+.final h2{display:block;font-size:clamp(2.2rem,9vw,3.4rem);margin-bottom:14px}
+.final h2:after{display:none}
+.final p{color:var(--muted);margin-bottom:30px}
+footer{border-top:1px solid var(--line);text-align:center;padding:26px 0 40px;font:12px var(--mono);color:var(--muted)}
+
+@media(prefers-reduced-motion:reduce){.ticker div{animation:none;padding-left:20px}html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+
+<div class="ticker"><div>★ 50,000+ videos &amp; web series &nbsp;&nbsp;★ one-time payment &nbsp;&nbsp;★ lifetime access &nbsp;&nbsp;★ instant delivery on Telegram &nbsp;&nbsp;★ 50,000+ videos &amp; web series &nbsp;&nbsp;★ one-time payment &nbsp;&nbsp;★ lifetime access</div></div>
+
+<div class="wrap">
+  <header>
+    <div class="logo"><i></i>Membership Pro</div>
+    <div class="pill">Live on Telegram</div>
+  </header>
+
+  <main>
+    <div class="hero">
+      <span class="tape">PREMIUM MEDIA VAULT</span>
+      <h1>50,000+ Videos &amp; <em>Web Series</em></h1>
+      <p class="lead">The complete Membership Pro collection, delivered to you in one private Telegram channel. Pay once and get your link instantly.</p>
+      <div class="price"><b>₹399</b><small>Only<br>One-time payment<br>Lifetime access</small></div>
+      <p class="stars">= 250 Telegram Stars</p>
+      <a class="btn" href="https://t.me/bundlepro_bot" target="_blank" rel="noopener">Get Access →</a>
+      <div class="ticks"><span>One-time payment</span><span>No subscription</span><span>Delivered on Telegram</span></div>
+    </div>
+
+    <div class="reel">
+      <div class="top"><span>REEL NO. 0399</span><span>MEMBERSHIP PRO</span></div>
+      <div class="grid">
+        <div><b>50K+</b><span>Videos</span></div>
+        <div><b>∞</b><span>Lifetime</span></div>
+        <div><b>One time</b><span>Payment</span></div>
+        <div><b>24/7</b><span>Delivery</span></div>
+      </div>
+      <div class="bot"></div>
+    </div>
+  </main>
+</div>
+<div class="edge"></div>
+
+<div class="wrap">
+  <section>
+    <h2>What you get</h2>
+    <div class="cards">
+      <div class="card"><span class="k">A</span><div class="ic">⚡</div><h3>Instant access</h3><p>Your channel link arrives the moment your payment is confirmed. No waiting around.</p></div>
+      <div class="card"><span class="k">B</span><div class="ic">▶️</div><h3>50,000+ videos</h3><p>Videos and web series collected in one premium library.</p></div>
+      <div class="card"><span class="k">C</span><div class="ic">₹</div><h3>Pay once</h3><p>₹399 (250 Telegram Stars), one time. Nothing renews, nothing gets charged again.</p></div>
+      <div class="card"><span class="k">D</span><div class="ic">∞</div><h3>Lifetime access</h3><p>Keep access for good, with new content added regularly.</p></div>
+      <div class="card"><span class="k">E</span><div class="ic">🔄</div><h3>Regular updates</h3><p>The library keeps growing, and new videos are added to the same channel.</p></div>
+      <div class="card"><span class="k">F</span><div class="ic">✈️</div><h3>Telegram delivery</h3><p>Everything is delivered by our official bot, @bundlepro_bot.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>How it works</h2>
+    <div class="steps">
+      <div class="step"><i>1</i><h3>Open the bot</h3><p>Tap Get Access. @bundlepro_bot opens in Telegram.</p></div>
+      <div class="step"><i>2</i><h3>Pay 250 Telegram Stars</h3><p>250 Stars equal ₹399. Pay once, right inside Telegram.</p></div>
+      <div class="step"><i>3</i><h3>Get your link</h3><p>Your private channel link arrives instantly in the chat.</p></div>
+    </div>
+    <div class="steps-cta"><a class="btn" href="https://t.me/bundlepro_bot" target="_blank" rel="noopener">Get Instant Access →</a></div>
+  </section>
+
+  <section>
+    <h2>Important information</h2>
+    <details open><summary>One-time payment</summary><p>₹399 (250 Telegram Stars) is charged once. There is no subscription and no auto-renewal, ever.</p></details>
+    <details><summary>Access &amp; delivery</summary><p>After payment, your private channel link arrives in the bot chat. Everything happens through our official bot, @bundlepro_bot. Please don't trust anyone else claiming to sell it.</p></details>
+  </section>
+
+  <div class="final">
+    <span class="tape">LAST CALL</span>
+    <h2>Get instant access now.</h2>
+    <p>Pay once and continue right inside Telegram.</p>
+    <a class="btn" href="https://t.me/bundlepro_bot" target="_blank" rel="noopener">Get Instant Access →</a>
+  </div>
+</div>
+
+<footer>© 2026 Membership Pro. All rights reserved.</footer>
+
+</body>
+</html>
